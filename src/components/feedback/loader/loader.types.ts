@@ -1,11 +1,11 @@
 import type { ReactNode, CSSProperties } from 'react';
 import type { TFunction } from 'i18next';
 
-import type { Size } from '@/types';
+import type { VALID_SIZES, VALID_COLORS, VALID_VARIANTS } from './loader.constant';
 
-export type LoaderSize = 'inherit' | Size;
-export type LoaderVariant = 'circle' | 'arrows' | 'custom';
-export type LoaderColor = 'current' | 'primary' | 'info' | 'error' | 'success' | 'warning';
+export type LoaderSize = (typeof VALID_SIZES)[number];
+export type LoaderColor = (typeof VALID_COLORS)[number];
+export type LoaderVariant = (typeof VALID_VARIANTS)[number];
 
 interface StyleSlots<T> {
 	/** Root wrapper element */
@@ -35,7 +35,7 @@ type PresetLoaderProps = {
 };
 
 type CustomLoaderProps = {
-	variant: 'custom';
+	variant: Extract<LoaderVariant, 'custom'>;
 	/**
 	 * Custom react element to render as the loader.
 	 */

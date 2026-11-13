@@ -1,9 +1,11 @@
 import type { ReactNode } from 'react';
 
-export type Size = 'sm' | 'md' | 'lg';
-export type Mode = 'system' | 'light' | 'dark';
-export type Locale = 'en' | 'hi' | 'ur';
-export type Direction = 'ltr' | 'rtl';
+import type { VALID_SIZES, VALID_MODES, SUPPORTED_LANGUAGES, VALID_DIRECTIONS } from '@/constants';
+
+export type Size = (typeof VALID_SIZES)[number];
+export type Mode = (typeof VALID_MODES)[number];
+export type Locale = (typeof SUPPORTED_LANGUAGES)[number];
+export type Direction = (typeof VALID_DIRECTIONS)[number];
 
 export interface ThemeContextType {
 	mode: Mode;

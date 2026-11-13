@@ -1,9 +1,15 @@
+import { VALID_SIZES as SIZES } from '@/constants';
+
 import type { LoaderSize } from './loader.types';
 
 export const DEFAULT_SIZE = 'md';
 export const DEFAULT_COLOR = 'primary';
 export const DEFAULT_VARIANT = 'circle';
 export const DEFAULT_ROOT_ELEMENT_ID = 'root';
+
+export const VALID_SIZES = ['inherit', ...SIZES] as const;
+export const VALID_COLORS = ['current', 'primary', 'info', 'error', 'success', 'warning'] as const;
+export const VALID_VARIANTS = ['circle', 'arrows', 'custom'] as const;
 
 export const SIZE_CLASSES: Record<LoaderSize, string> = {
 	sm: 'gap-2 text-base/[1]',
