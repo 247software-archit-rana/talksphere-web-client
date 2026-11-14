@@ -2,9 +2,11 @@
 
 /* theme layer */
 @import './theme.css' layer(theme);
+@import '../components/overlay/tooltip/styles/tooltip.theme.css' layer(theme);
 @import '../components/feedback/loader/styles/loader.theme.css' layer(theme);
 
 /* components layer */
+@import '../components/overlay/tooltip/styles/tooltip.css' layer(components);
 @import '../components/feedback/loader/styles/loader.css' layer(components);
 
 /* utilities layer */

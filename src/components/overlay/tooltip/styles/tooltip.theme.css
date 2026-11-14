@@ -1,0 +1,8 @@
+:root {
+	--ts-tooltip-z-index: 2000;
+
+	--ts-tooltip-bg: light-dark(oklch(0% 0 0 / 0.851), oklch(49.261% 0.00006 271.152 / 0.922));
+	--ts-tooltip-text: light-dark(oklch(100% 0.00011 271.152), oklch(100% 0.00011 271.152));
+
+	--ts-tooltip-max-width: clamp(200px, 45vw, 450px);
+}

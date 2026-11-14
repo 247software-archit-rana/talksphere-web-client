@@ -1,0 +1,14 @@
+.ts-tooltip {
+	width: max-content;
+	z-index: var(--ts-tooltip-z-index);
+	max-width: var(--ts-tooltip-max-width);
+}
+
+.ts-tooltip-arrow {
+	color: var(--ts-tooltip-bg);
+}
+
+.ts-tooltip-content {
+	color: var(--ts-tooltip-text);
+	background-color: var(--ts-tooltip-bg);
+}
