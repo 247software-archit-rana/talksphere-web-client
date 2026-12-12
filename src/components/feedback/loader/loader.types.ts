@@ -25,7 +25,7 @@ type PresetLoaderProps = {
 	 * Controls the visual appearance
 	 * of the loading indicator
 	 *
-	 * Set to `'custom'` when want to show a
+	 * Set to `'custom'` when you want to show a
 	 * custom element via the `indicator` prop.
 	 *
 	 * @default `'circle'`
@@ -37,7 +37,7 @@ type PresetLoaderProps = {
 type CustomLoaderProps = {
 	variant: Extract<LoaderVariant, 'custom'>;
 	/**
-	 * Custom react element to render as the loader.
+	 * Custom React element to render as the loader.
 	 */
 	indicator: ReactNode;
 };
@@ -63,7 +63,7 @@ type LoaderFullscreenProps =
 	| {
 			/**
 			 * Renders the loader over the whole viewport, blocking
-			 * the page until the load finished. Implies `backdrop`.
+			 * the page until the load finishes. Implies `backdrop`.
 			 *
 			 * @default `false`
 			 */
