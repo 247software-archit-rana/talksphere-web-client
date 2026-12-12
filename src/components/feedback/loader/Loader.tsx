@@ -3,7 +3,9 @@ import { createPortal } from 'react-dom';
 import { clsx } from 'clsx';
 import { useTranslation } from 'react-i18next';
 
-import { DEFAULT_SIZE, DEFAULT_COLOR, DEFAULT_VARIANT, SIZE_CLASSES, BACKDROP_SIZE_CLASSES, INDICATOR_SIZE_CLASSES, DEFAULT_ROOT_ELEMENT_ID } from './loader.constant';
+import { isRenderable } from '@/utils';
+import { SIZE_CLASSES, BACKDROP_SIZE_CLASSES, INDICATOR_SIZE_CLASSES } from './loader.constant';
+import { resolveSize, resolveColor, resolveVariant, resolveRootElementId } from './loader.utils';
 
 import type { LoaderProps, LoaderContentProps } from './loader.types';
 
@@ -15,7 +17,7 @@ const LoaderContent = memo((props: LoaderContentProps) => {
 	const descriptionClass = clsx('flex items-center justify-center text-center', classNames?.description);
 
 	return (
-		<div role='status' style={styles?.container} className={containerClass} aria-label={description ? undefined : t('LOADING')}>
+		<div role='status' style={styles?.container} className={containerClass} aria-label={isRenderable(description) ? undefined : t('LOADING')}>
 			<div style={styles?.indicator} className={indicatorClass}>
 				{variant === 'circle' && (
 					<svg className='animate-spin' fill='currentColor' height='1em' width='1em' viewBox='0 0 32 32' aria-hidden='true'>
@@ -29,7 +31,7 @@ const LoaderContent = memo((props: LoaderContentProps) => {
 				)}
 				{variant === 'custom' && props.indicator}
 			</div>
-			{description && (
+			{isRenderable(description) && (
 				<span style={styles?.description} className={descriptionClass}>
 					{description}
 				</span>
@@ -39,7 +41,7 @@ const LoaderContent = memo((props: LoaderContentProps) => {
 });
 
 const Loader = (props: LoaderProps) => {
-	const { styles, classNames, description, show: showProp = true, size = DEFAULT_SIZE, color = DEFAULT_COLOR, variant = DEFAULT_VARIANT } = props;
+	const { styles, classNames, description, show: showProp = true } = props;
 
 	const { t } = useTranslation();
 
@@ -48,12 +50,16 @@ const Loader = (props: LoaderProps) => {
 	const [showLoader, setShowLoader] = useState(false);
 
 	const timer = useRef<number>(undefined);
-	const rootElementId = useRef(props.fullscreen ? props.rootElementId || DEFAULT_ROOT_ELEMENT_ID : '');
+	const rootElementId = useRef(props.fullscreen ? resolveRootElementId(props.rootElementId) : '');
 
 	if (prevShow !== showProp) {
 		setPrevShow(showProp);
 		if (!showProp) setShowLoader(false);
 	}
+
+	const size = resolveSize(props.size);
+	const color = resolveColor(props.color);
+	const variant = resolveVariant(props.variant);
 
 	const show = delay ? showProp && showLoader : showProp;
 	const commonProps = { t, size, color, styles, classNames, description };
@@ -101,7 +107,7 @@ const Loader = (props: LoaderProps) => {
 		<>
 			{props.backdrop ? (
 				<div style={styles?.root} className={clsx('relative w-full', classNames?.root)} aria-busy={show}>
-					{props.children && <div inert={show}>{props.children}</div>}
+					{isRenderable(props.children) && <div inert={show}>{props.children}</div>}
 					{show && (
 						<div style={styles?.backdrop} className={backdropClass}>
 							<LoaderContent {...commonProps} {...variantProps} />

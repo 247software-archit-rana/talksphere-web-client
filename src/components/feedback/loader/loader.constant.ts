@@ -2,6 +2,8 @@ import { VALID_SIZES as SIZES } from '@/constants';
 
 import type { LoaderSize } from './loader.types';
 
+export const COMPONENT_NAME = 'Loader';
+
 export const DEFAULT_SIZE = 'md';
 export const DEFAULT_COLOR = 'primary';
 export const DEFAULT_VARIANT = 'circle';
