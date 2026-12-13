@@ -1,10 +1,10 @@
 import { memo, useState, useRef, useEffect } from 'react';
 import { createPortal } from 'react-dom';
-import { clsx } from 'clsx';
+import clsx from 'clsx';
 import { useTranslation } from 'react-i18next';
 
 import { isRenderable } from '@/utils';
-import { SIZE_CLASSES, BACKDROP_SIZE_CLASSES, INDICATOR_SIZE_CLASSES } from './loader.constant';
+import { ROLE, DEFAULT_SHOW, SIZE_CLASSES, BACKDROP_SIZE_CLASSES, INDICATOR_SIZE_CLASSES } from './loader.constant';
 import { resolveSize, resolveColor, resolveVariant, resolveRootElementId } from './loader.utils';
 
 import type { LoaderProps, LoaderContentProps } from './loader.types';
@@ -17,7 +17,7 @@ const LoaderContent = memo((props: LoaderContentProps) => {
 	const descriptionClass = clsx('flex items-center justify-center text-center', classNames?.description);
 
 	return (
-		<div role='status' style={styles?.container} className={containerClass} aria-label={isRenderable(description) ? undefined : t('LOADING')}>
+		<div role={ROLE} style={styles?.container} className={containerClass} aria-label={isRenderable(description) ? undefined : t('LOADING')}>
 			<div style={styles?.indicator} className={indicatorClass}>
 				{variant === 'circle' && (
 					<svg className='animate-spin' fill='currentColor' height='1em' width='1em' viewBox='0 0 32 32' aria-hidden='true'>
@@ -41,7 +41,7 @@ const LoaderContent = memo((props: LoaderContentProps) => {
 });
 
 const Loader = (props: LoaderProps) => {
-	const { styles, classNames, description, show: showProp = true } = props;
+	const { styles, classNames, description, show: showProp = DEFAULT_SHOW } = props;
 
 	const { t } = useTranslation();
 
