@@ -5,79 +5,79 @@
 	--ts-font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
 
 	/* teal */
-	--ts-teal-100: #c2ede8;
-	--ts-teal-200: #8fddd5;
-	--ts-teal-300: #52c9be;
-	--ts-teal-400: #22ada2;
-	--ts-teal-500: #11998e;
-	--ts-teal-600: #0b6e68;
-	--ts-teal-700: #085551;
-	--ts-teal-800: #054441;
-	--ts-teal-900: #032b29;
+	--ts-teal-100: oklch(91.444% 0.04491 187.869);
+	--ts-teal-200: oklch(84.475% 0.07787 187.679);
+	--ts-teal-300: oklch(76.586% 0.10745 186.83);
+	--ts-teal-400: oklch(67.617% 0.11183 186.58);
+	--ts-teal-500: oklch(61.576% 0.10537 185.792);
+	--ts-teal-600: oklch(48.629% 0.08194 188.129);
+	--ts-teal-700: oklch(40.671% 0.06773 189.203);
+	--ts-teal-800: oklch(34.992% 0.05821 189.736);
+	--ts-teal-900: oklch(26.201% 0.04284 189.905);
 
 	/* green */
-	--ts-green-100: #d2fbe1;
-	--ts-green-200: #a6f6c4;
-	--ts-green-300: #6bf2a0;
-	--ts-green-400: #38ef7d;
-	--ts-green-500: #14d666;
-	--ts-green-600: #0fae55;
-	--ts-green-700: #0c8845;
-	--ts-green-800: #096536;
-	--ts-green-900: #064224;
+	--ts-green-100: oklch(95.215% 0.05468 157.479);
+	--ts-green-200: oklch(90.814% 0.10452 156.272);
+	--ts-green-300: oklch(86.534% 0.16577 154.219);
+	--ts-green-400: oklch(83.894% 0.21132 150.681);
+	--ts-green-500: oklch(76.706% 0.20751 150.067);
+	--ts-green-600: oklch(65.796% 0.17478 150.788);
+	--ts-green-700: oklch(55.017% 0.14176 151.885);
+	--ts-green-800: oklch(44.602% 0.1097 153.621);
+	--ts-green-900: oklch(33.478% 0.07831 155.154);
 
 	/* gray */
-	--ts-gray-100: #f4f5f5;
-	--ts-gray-200: #eaebec;
-	--ts-gray-300: #e2e4e5;
-	--ts-gray-400: #c6c9cb;
-	--ts-gray-500: #9ba0a3;
-	--ts-gray-600: #6e7275;
-	--ts-gray-700: #4a4e51;
-	--ts-gray-800: #2a2d2f;
-	--ts-gray-900: #141617;
+	--ts-gray-100: oklch(96.939% 0.0011 202.654);
+	--ts-gray-200: oklch(93.959% 0.00182 249.174);
+	--ts-gray-300: oklch(91.762% 0.00264 230.318);
+	--ts-gray-400: oklch(83.414% 0.00442 237.215);
+	--ts-gray-500: oklch(70.262% 0.0073 234.077);
+	--ts-gray-600: oklch(54.961% 0.00681 240.186);
+	--ts-gray-700: oklch(42.133% 0.00725 240.177);
+	--ts-gray-800: oklch(29.495% 0.00563 236.911);
+	--ts-gray-900: oklch(19.842% 0.00374 229.242);
 
 	/* text */
-	--ts-text-primary: light-dark(#141617, #edeef0);
-	--ts-text-secondary: light-dark(#4a4e51, #a9adb0);
-	--ts-text-tertiary: light-dark(#6e7275, #909497);
+	--ts-text-primary: light-dark(oklch(19.842% 0.00374 229.242), oklch(94.892% 0.003 264.786));
+	--ts-text-secondary: light-dark(oklch(42.133% 0.00725 240.177), oklch(74.532% 0.00634 240.256));
+	--ts-text-tertiary: light-dark(oklch(54.961% 0.00681 240.186), oklch(66.418% 0.00651 240.222));
 
 	/* surface */
-	--ts-bg-primary: light-dark(#fafafa, #0b0b0c);
-	--ts-bg-secondary: light-dark(#ffffff, #141516);
-	--ts-bg-tertiary: light-dark(#f4f5f5, #1f2123);
-	--ts-bg-quaternary: light-dark(#eaebec, #292c2e);
+	--ts-bg-primary: light-dark(oklch(98.511% 0.00011 271.152), oklch(15.004% 0.00214 286.029));
+	--ts-bg-secondary: light-dark(oklch(100% 0.00011 271.152), oklch(19.504% 0.00258 248.159));
+	--ts-bg-tertiary: light-dark(oklch(96.939% 0.0011 202.654), oklch(24.648% 0.00485 248.161));
+	--ts-bg-quaternary: light-dark(oklch(93.959% 0.00182 249.174), oklch(29.091% 0.00565 236.913));
 
 	/* border */
-	--ts-border-primary: light-dark(#e2e4e5, #33363a);
-	--ts-border-secondary: light-dark(#c6c9cb, #484c51);
+	--ts-border-primary: light-dark(oklch(91.762% 0.00264 230.318), oklch(33.151% 0.00821 255.631));
+	--ts-border-secondary: light-dark(oklch(83.414% 0.00442 237.215), oklch(41.467% 0.00988 254.029));
 
 	/* shadow */
-	--ts-shadow-primary: light-dark(rgba(0, 0, 0, 0.12), rgba(255, 255, 255, 0.1));
+	--ts-shadow-primary: light-dark(oklch(0% 0 0 / 0.12), oklch(100% 0.00011 271.152 / 0.1));
 
 	/* status */
-	--ts-info: light-dark(#2f80ed, #29b6f6);
-	--ts-error: light-dark(#ff4d4f, #fd5631);
-	--ts-success: light-dark(#52c41a, #66bb6a);
-	--ts-warning: light-dark(#faad14, #e0b400);
-	--ts-bg-info: light-dark(#eaf2fd, #1f2d3f);
-	--ts-bg-error: light-dark(#fdeced, #422325);
-	--ts-bg-success: light-dark(#e8f8f1, #19302b);
-	--ts-bg-warning: light-dark(#fef5e4, #342b1a);
-	--ts-info-hover: light-dark(#1368db, #55c5f8);
-	--ts-error-hover: light-dark(#ff1f22, #fd7b5e);
-	--ts-success-hover: light-dark(#419b15, #86c989);
-	--ts-warning-hover: light-dark(#db9405, #ffd00f);
+	--ts-info: light-dark(oklch(60.927% 0.18194 257.309), oklch(73.373% 0.14508 234.643));
+	--ts-error: light-dark(oklch(67.322% 0.21434 24.448), oklch(67.589% 0.20922 33.913));
+	--ts-success: light-dark(oklch(72.556% 0.21819 138.505), oklch(71.849% 0.14165 144.916));
+	--ts-warning: light-dark(oklch(80.162% 0.16507 75.999), oklch(78.672% 0.16076 90.978));
+	--ts-bg-info: light-dark(oklch(95.834% 0.0172 256.381), oklch(29.325% 0.03821 255.059));
+	--ts-bg-error: light-dark(oklch(95.684% 0.01849 13.049), oklch(29.795% 0.04747 16.161));
+	--ts-bg-success: light-dark(oklch(96.535% 0.01917 168.256), oklch(28.833% 0.03069 178.593));
+	--ts-bg-warning: light-dark(oklch(97.262% 0.02427 83.389), oklch(29.413% 0.03119 82.787));
+	--ts-info-hover: light-dark(oklch(53.976% 0.19205 258.528), oklch(77.938% 0.12428 231.17));
+	--ts-error-hover: light-dark(oklch(63.695% 0.24853 27.789), oklch(72.838% 0.16498 33.887));
+	--ts-success-hover: light-dark(oklch(61.059% 0.18167 138.377), oklch(77.451% 0.11281 145.468));
+	--ts-warning-hover: light-dark(oklch(71.949% 0.1511 74.635), oklch(87.319% 0.17675 92.019));
 
 	/* brand */
-	--ts-brand: light-dark(#11998e, #38ef7d);
-	--ts-bg-brand: light-dark(#e6f7f5, #1a302b);
-	--ts-brand-hover: light-dark(#0b6e68, #6bf2a0);
-	--ts-brand-active: light-dark(#085551, #14d666);
-	--ts-shadow-brand: light-dark(#11998e3d, #38ef7d2e);
+	--ts-brand: light-dark(oklch(61.576% 0.10537 185.792), oklch(83.894% 0.21132 150.681));
+	--ts-bg-brand: light-dark(oklch(96.303% 0.01808 188.736), oklch(28.896% 0.02967 178.059));
+	--ts-brand-hover: light-dark(oklch(48.629% 0.08194 188.129), oklch(86.534% 0.16577 154.219));
+	--ts-brand-active: light-dark(oklch(40.671% 0.06773 189.203), oklch(76.706% 0.20751 150.067));
+	--ts-shadow-brand: light-dark(oklch(61.576% 0.10537 185.792 / 0.239), oklch(83.894% 0.21132 150.681 / 0.18));
 
 	/* gradient */
-	--ts-gradient: linear-gradient(135deg, #38ef7d 0%, #11998e 100%);
+	--ts-gradient: linear-gradient(135deg, oklch(83.894% 0.21132 150.681) 0%, oklch(61.576% 0.10537 185.792) 100%);
 }
 
 :root[data-theme='light'] {
