@@ -1,0 +1,43 @@
+:root {
+	--ts-btn-cursor: pointer;
+	--ts-btn-loading-cursor: wait;
+	--ts-btn-disabled-cursor: not-allowed;
+
+	--ts-btn-loading-opacity: 0.65;
+
+	--ts-btn-solid-text: light-dark(oklch(94.892% 0.003 264.786), oklch(19.842% 0.00374 229.242));
+
+	/* disabled */
+	--ts-btn-disabled: light-dark(oklch(88.531% 0.0001 271.152), oklch(52.78% 0.00006 271.152));
+	--ts-btn-bg-disabled: light-dark(oklch(0% 0 0 / 0.039), oklch(100% 0.00011 271.152 / 0.078));
+
+	/* default */
+	--ts-btn-default: light-dark(oklch(19.842% 0.00374 229.242), oklch(94.892% 0.003 264.786));
+	--ts-btn-bg-default: light-dark(oklch(0% 0 0 / 0.039), oklch(100% 0.00011 271.152 / 0.078));
+	--ts-btn-default-hover: light-dark(oklch(29.495% 0.00563 236.911), oklch(88.798% 0.00598 264.649));
+
+	/* primary */
+	--ts-btn-primary: var(--ts-brand);
+	--ts-btn-bg-primary: var(--ts-bg-brand);
+	--ts-btn-primary-hover: var(--ts-brand-hover);
+
+	/* info */
+	--ts-btn-info: var(--ts-info);
+	--ts-btn-bg-info: var(--ts-bg-info);
+	--ts-btn-info-hover: var(--ts-info-hover);
+
+	/* error */
+	--ts-btn-error: var(--ts-error);
+	--ts-btn-bg-error: var(--ts-bg-error);
+	--ts-btn-error-hover: var(--ts-error-hover);
+
+	/* success */
+	--ts-btn-success: var(--ts-success);
+	--ts-btn-bg-success: var(--ts-bg-success);
+	--ts-btn-success-hover: var(--ts-success-hover);
+
+	/* warning */
+	--ts-btn-warning: var(--ts-warning);
+	--ts-btn-bg-warning: var(--ts-bg-warning);
+	--ts-btn-warning-hover: var(--ts-warning-hover);
+}

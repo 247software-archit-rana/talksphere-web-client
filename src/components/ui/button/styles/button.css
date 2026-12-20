@@ -1,0 +1,375 @@
+.ts-btn {
+	@apply w-fit;
+	cursor: var(--ts-btn-cursor);
+}
+
+.ts-btn.loading {
+	cursor: var(--ts-btn-loading-cursor);
+	opacity: var(--ts-btn-loading-opacity);
+}
+
+.ts-btn:is(:disabled, .disabled) {
+	cursor: var(--ts-btn-disabled-cursor);
+}
+
+.ts-btn-solid {
+	color: var(--ts-btn-solid-text);
+}
+
+.ts-btn-solid:not(:disabled, .disabled):focus-visible {
+	@apply outline outline-offset-2;
+}
+
+.ts-btn-solid-default {
+	background-color: var(--ts-btn-default);
+}
+
+.ts-btn-solid-default:not(:disabled, .disabled):is(.loading, :active) {
+	background-color: var(--ts-btn-default-hover);
+}
+
+.ts-btn-solid-default:not(:disabled, .disabled):focus-visible {
+	outline-color: var(--ts-btn-default);
+}
+
+.ts-btn-solid-primary {
+	background-color: var(--ts-btn-primary);
+}
+
+.ts-btn-solid-primary:not(:disabled, .disabled):is(.loading, :active) {
+	background-color: var(--ts-btn-primary-hover);
+}
+
+.ts-btn-solid-primary:not(:disabled, .disabled):focus-visible {
+	outline-color: var(--ts-btn-primary);
+}
+
+.ts-btn-solid-info {
+	background-color: var(--ts-btn-info);
+}
+
+.ts-btn-solid-info:not(:disabled, .disabled):is(.loading, :active) {
+	background-color: var(--ts-btn-info-hover);
+}
+
+.ts-btn-solid-info:not(:disabled, .disabled):focus-visible {
+	outline-color: var(--ts-btn-info);
+}
+
+.ts-btn-solid-error {
+	background-color: var(--ts-btn-error);
+}
+
+.ts-btn-solid-error:not(:disabled, .disabled):is(.loading, :active) {
+	background-color: var(--ts-btn-error-hover);
+}
+
+.ts-btn-solid-error:not(:disabled, .disabled):focus-visible {
+	outline-color: var(--ts-btn-error);
+}
+
+.ts-btn-solid-success {
+	background-color: var(--ts-btn-success);
+}
+
+.ts-btn-solid-success:not(:disabled, .disabled):is(.loading, :active) {
+	background-color: var(--ts-btn-success-hover);
+}
+
+.ts-btn-solid-success:not(:disabled, .disabled):focus-visible {
+	outline-color: var(--ts-btn-success);
+}
+
+.ts-btn-solid-warning {
+	background-color: var(--ts-btn-warning);
+}
+
+.ts-btn-solid-warning:not(:disabled, .disabled):is(.loading, :active) {
+	background-color: var(--ts-btn-warning-hover);
+}
+
+.ts-btn-solid-warning:not(:disabled, .disabled):focus-visible {
+	outline-color: var(--ts-btn-warning);
+}
+
+.ts-btn-outlined {
+	@apply border border-solid;
+}
+
+.ts-btn-dashed {
+	@apply border border-dashed;
+}
+
+.ts-btn-text:not(:disabled, .disabled):focus-visible,
+.ts-btn-link:not(:disabled, .disabled):focus-visible,
+.ts-btn-dashed:not(:disabled, .disabled):focus-visible,
+.ts-btn-outlined:not(:disabled, .disabled):focus-visible {
+	@apply outline-none;
+}
+
+.ts-btn-dashed-default,
+.ts-btn-outlined-default {
+	color: var(--ts-btn-default);
+	border-color: var(--ts-btn-default);
+}
+
+.ts-btn-dashed-default:not(:disabled, .disabled):is(.loading, :focus-visible, :active),
+.ts-btn-outlined-default:not(:disabled, .disabled):is(.loading, :focus-visible, :active) {
+	color: var(--ts-btn-primary);
+	border-color: var(--ts-btn-primary);
+	background-color: var(--ts-btn-bg-primary);
+}
+
+.ts-btn-dashed-primary,
+.ts-btn-outlined-primary {
+	color: var(--ts-btn-primary);
+	border-color: var(--ts-btn-primary);
+}
+
+.ts-btn-dashed-primary:not(:disabled, .disabled):is(.loading, :focus-visible, :active),
+.ts-btn-outlined-primary:not(:disabled, .disabled):is(.loading, :focus-visible, :active) {
+	background-color: var(--ts-btn-bg-primary);
+}
+
+.ts-btn-dashed-info,
+.ts-btn-outlined-info {
+	color: var(--ts-btn-info);
+	border-color: var(--ts-btn-info);
+}
+
+.ts-btn-dashed-info:not(:disabled, .disabled):is(.loading, :focus-visible, :active),
+.ts-btn-outlined-info:not(:disabled, .disabled):is(.loading, :focus-visible, :active) {
+	background-color: var(--ts-btn-bg-info);
+}
+
+.ts-btn-dashed-error,
+.ts-btn-outlined-error {
+	color: var(--ts-btn-error);
+	border-color: var(--ts-btn-error);
+}
+
+.ts-btn-dashed-error:not(:disabled, .disabled):is(.loading, :focus-visible, :active),
+.ts-btn-outlined-error:not(:disabled, .disabled):is(.loading, :focus-visible, :active) {
+	background-color: var(--ts-btn-bg-error);
+}
+
+.ts-btn-dashed-success,
+.ts-btn-outlined-success {
+	color: var(--ts-btn-success);
+	border-color: var(--ts-btn-success);
+}
+
+.ts-btn-dashed-success:not(:disabled, .disabled):is(.loading, :focus-visible, :active),
+.ts-btn-outlined-success:not(:disabled, .disabled):is(.loading, :focus-visible, :active) {
+	background-color: var(--ts-btn-bg-success);
+}
+
+.ts-btn-dashed-warning,
+.ts-btn-outlined-warning {
+	color: var(--ts-btn-warning);
+	border-color: var(--ts-btn-warning);
+}
+
+.ts-btn-dashed-warning:not(:disabled, .disabled):is(.loading, :focus-visible, :active),
+.ts-btn-outlined-warning:not(:disabled, .disabled):is(.loading, :focus-visible, :active) {
+	background-color: var(--ts-btn-bg-warning);
+}
+
+.ts-btn-text-default,
+.ts-btn-link-default {
+	color: var(--ts-btn-default);
+}
+
+.ts-btn-text-default:not(:disabled, .disabled):is(.loading, :focus-visible, :active) {
+	background-color: var(--ts-btn-bg-default);
+}
+
+.ts-btn-link-default:not(:disabled, .disabled):is(.loading, :focus-visible, :active) {
+	color: var(--ts-btn-primary-hover);
+}
+
+.ts-btn-text-primary,
+.ts-btn-link-primary {
+	color: var(--ts-btn-primary);
+}
+
+.ts-btn-text-primary:not(:disabled, .disabled):is(.loading, :focus-visible, :active) {
+	background-color: var(--ts-btn-bg-primary);
+}
+
+.ts-btn-link-primary:not(:disabled, .disabled):is(.loading, :focus-visible, :active) {
+	color: var(--ts-btn-primary-hover);
+}
+
+.ts-btn-text-info,
+.ts-btn-link-info {
+	color: var(--ts-btn-info);
+}
+
+.ts-btn-text-info:not(:disabled, .disabled):is(.loading, :focus-visible, :active) {
+	background-color: var(--ts-btn-bg-info);
+}
+
+.ts-btn-link-info:not(:disabled, .disabled):is(.loading, :focus-visible, :active) {
+	color: var(--ts-btn-info-hover);
+}
+
+.ts-btn-text-error,
+.ts-btn-link-error {
+	color: var(--ts-btn-error);
+}
+
+.ts-btn-text-error:not(:disabled, .disabled):is(.loading, :focus-visible, :active) {
+	background-color: var(--ts-btn-bg-error);
+}
+
+.ts-btn-link-error:not(:disabled, .disabled):is(.loading, :focus-visible, :active) {
+	color: var(--ts-btn-error-hover);
+}
+
+.ts-btn-text-success,
+.ts-btn-link-success {
+	color: var(--ts-btn-success);
+}
+
+.ts-btn-text-success:not(:disabled, .disabled):is(.loading, :focus-visible, :active) {
+	background-color: var(--ts-btn-bg-success);
+}
+
+.ts-btn-link-success:not(:disabled, .disabled):is(.loading, :focus-visible, :active) {
+	color: var(--ts-btn-success-hover);
+}
+
+.ts-btn-text-warning,
+.ts-btn-link-warning {
+	color: var(--ts-btn-warning);
+}
+
+.ts-btn-text-warning:not(:disabled, .disabled):is(.loading, :focus-visible, :active) {
+	background-color: var(--ts-btn-bg-warning);
+}
+
+.ts-btn-link-warning:not(:disabled, .disabled):is(.loading, :focus-visible, :active) {
+	color: var(--ts-btn-warning-hover);
+}
+
+.ts-btn-text:is(:disabled, .disabled),
+.ts-btn-link:is(:disabled, .disabled),
+.ts-btn-solid:is(:disabled, .disabled),
+.ts-btn-dashed:is(:disabled, .disabled),
+.ts-btn-outlined:is(:disabled, .disabled) {
+	color: var(--ts-btn-disabled);
+}
+
+.ts-btn-solid:is(:disabled, .disabled),
+.ts-btn-dashed:is(:disabled, .disabled),
+.ts-btn-outlined:is(:disabled, .disabled) {
+	border-color: var(--ts-btn-disabled);
+	background-color: var(--ts-btn-bg-disabled);
+}
+
+@media (hover: hover) {
+	.ts-btn-solid-default:not(:disabled, .disabled):hover {
+		background-color: var(--ts-btn-default-hover);
+	}
+
+	.ts-btn-solid-primary:not(:disabled, .disabled):hover {
+		background-color: var(--ts-btn-primary-hover);
+	}
+
+	.ts-btn-solid-info:not(:disabled, .disabled):hover {
+		background-color: var(--ts-btn-info-hover);
+	}
+
+	.ts-btn-solid-error:not(:disabled, .disabled):hover {
+		background-color: var(--ts-btn-error-hover);
+	}
+
+	.ts-btn-solid-success:not(:disabled, .disabled):hover {
+		background-color: var(--ts-btn-success-hover);
+	}
+
+	.ts-btn-solid-warning:not(:disabled, .disabled):hover {
+		background-color: var(--ts-btn-warning-hover);
+	}
+
+	.ts-btn-dashed-default:not(:disabled, .disabled):hover,
+	.ts-btn-outlined-default:not(:disabled, .disabled):hover {
+		color: var(--ts-btn-primary);
+		border-color: var(--ts-btn-primary);
+		background-color: var(--ts-btn-bg-primary);
+	}
+
+	.ts-btn-dashed-primary:not(:disabled, .disabled):hover,
+	.ts-btn-outlined-primary:not(:disabled, .disabled):hover {
+		background-color: var(--ts-btn-bg-primary);
+	}
+
+	.ts-btn-dashed-info:not(:disabled, .disabled):hover,
+	.ts-btn-outlined-info:not(:disabled, .disabled):hover {
+		background-color: var(--ts-btn-bg-info);
+	}
+
+	.ts-btn-dashed-error:not(:disabled, .disabled):hover,
+	.ts-btn-outlined-error:not(:disabled, .disabled):hover {
+		background-color: var(--ts-btn-bg-error);
+	}
+
+	.ts-btn-dashed-success:not(:disabled, .disabled):hover,
+	.ts-btn-outlined-success:not(:disabled, .disabled):hover {
+		background-color: var(--ts-btn-bg-success);
+	}
+
+	.ts-btn-dashed-warning:not(:disabled, .disabled):hover,
+	.ts-btn-outlined-warning:not(:disabled, .disabled):hover {
+		background-color: var(--ts-btn-bg-warning);
+	}
+
+	.ts-btn-text-default:not(:disabled, .disabled):hover {
+		background-color: var(--ts-btn-bg-default);
+	}
+
+	.ts-btn-link-default:not(:disabled, .disabled):hover {
+		color: var(--ts-btn-primary-hover);
+	}
+
+	.ts-btn-text-primary:not(:disabled, .disabled):hover {
+		background-color: var(--ts-btn-bg-primary);
+	}
+
+	.ts-btn-link-primary:not(:disabled, .disabled):hover {
+		color: var(--ts-btn-primary-hover);
+	}
+
+	.ts-btn-text-info:not(:disabled, .disabled):hover {
+		background-color: var(--ts-btn-bg-info);
+	}
+
+	.ts-btn-link-info:not(:disabled, .disabled):hover {
+		color: var(--ts-btn-info-hover);
+	}
+
+	.ts-btn-text-error:not(:disabled, .disabled):hover {
+		background-color: var(--ts-btn-bg-error);
+	}
+
+	.ts-btn-link-error:not(:disabled, .disabled):hover {
+		color: var(--ts-btn-error-hover);
+	}
+
+	.ts-btn-text-success:not(:disabled, .disabled):hover {
+		background-color: var(--ts-btn-bg-success);
+	}
+
+	.ts-btn-link-success:not(:disabled, .disabled):hover {
+		color: var(--ts-btn-success-hover);
+	}
+
+	.ts-btn-text-warning:not(:disabled, .disabled):hover {
+		background-color: var(--ts-btn-bg-warning);
+	}
+
+	.ts-btn-link-warning:not(:disabled, .disabled):hover {
+		color: var(--ts-btn-warning-hover);
+	}
+}
